@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-blob bg-blob--1" aria-hidden="true"></div>
+  <div class="bg-blob bg-blob--2" aria-hidden="true"></div>
+  <div class="bg-blob bg-blob--3" aria-hidden="true"></div>
+  <main class="desk">
+    <div class="machine" id="machine">
+      <div class="badge">
+        <span class="badge-dot"></span>
+        <span class="badge-text">Calculator</span>
+        <span class="badge-dot"></span>
+      </div>
+
+      <section class="tape-window" aria-label="Calculation history">
+        <div class="tape" id="tape">
+          <p class="tape-empty">— history is empty —</p>
+        </div>
+      </section>
+
+      <section class="display-row">
+        <div class="display" id="display" aria-live="polite">0</div>
+      </section>
+
+      <section class="keypad">
+        <button class="key key--fn" data-action="clear" aria-label="All clear">AC</button>
+        <button class="key key--fn" data-action="delete" aria-label="Delete last digit">⌫</button>
+        <button class="key key--fn" data-action="percent" aria-label="Percent">%</button>
+        <button class="key key--op" data-action="operator" data-op="÷" aria-label="Divide">÷</button>
+
+        <button class="key key--num" data-num="7">7</button>
+        <button class="key key--num" data-num="8">8</button>
+        <button class="key key--num" data-num="9">9</button>
+        <button class="key key--op" data-action="operator" data-op="×" aria-label="Multiply">×</button>
+
+        <button class="key key--num" data-num="4">4</button>
+        <button class="key key--num" data-num="5">5</button>
+        <button class="key key--num" data-num="6">6</button>
+        <button class="key key--op" data-action="operator" data-op="−" aria-label="Subtract">−</button>
+
+        <button class="key key--num" data-num="1">1</button>
+        <button class="key key--num" data-num="2">2</button>
+        <button class="key key--num" data-num="3">3</button>
+        <button class="key key--op" data-action="operator" data-op="+" aria-label="Add">+</button>
+
+        <button class="key key--num key--zero" data-num="0">0</button>
+        <button class="key key--num" data-action="decimal" aria-label="Decimal point">.</button>
+        <button class="key key--eq" data-action="equals" aria-label="Equals">=</button>
+      </section>
+    </div>
+    <p class="hint">Type to calculate · Enter = equals · Esc = clear</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
